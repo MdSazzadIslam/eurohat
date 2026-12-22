@@ -1,0 +1,234 @@
+@import "tailwindcss";
+
+:root {
+  --paper: #f5f4ef;
+  --paper-2: #eceae3;
+  --ink: #12251c;
+  --muted: #5c6b63;
+  --line: #e3e0d6;
+  --forest: #0b3b2e;
+  --forest-2: #124a3a;
+  --cobalt: #0f5a43;
+  --leaf: #147a52;
+  --gold: #d7a84b;
+  --cream: #f3ead4;
+  --clay: #b8512a;
+  --card: #ffffff;
+}
+
+@theme inline {
+  --color-paper: var(--paper);
+  --color-paper-2: var(--paper-2);
+  --color-ink: var(--ink);
+  --color-muted: var(--muted);
+  --color-line: var(--line);
+  --color-forest: var(--forest);
+  --color-forest-2: var(--forest-2);
+  --color-cobalt: var(--cobalt);
+  --color-leaf: var(--leaf);
+  --color-gold: var(--gold);
+  --color-cream: var(--cream);
+  --color-clay: var(--clay);
+  --color-card: var(--card);
+  --font-sans: var(--font-jakarta);
+  --font-display: var(--font-jakarta);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  min-height: 100%;
+}
+
+body {
+  background:
+    radial-gradient(circle at top left, rgba(11, 59, 46, 0.05), transparent 32%),
+    radial-gradient(circle at 92% 8%, rgba(215, 168, 75, 0.08), transparent 22%),
+    var(--paper);
+  color: var(--ink);
+  font-family: var(--font-jakarta), sans-serif;
+}
+
+h1,
+h2,
+h3,
+.display {
+  font-family: var(--font-jakarta), sans-serif;
+  letter-spacing: -0.03em;
+  font-weight: 700;
+}
+
+a {
+  color: inherit;
+}
+
+input,
+select,
+textarea,
+button {
+  font: inherit;
+}
+
+.shell {
+  width: min(1160px, calc(100% - 2rem));
+  margin-inline: auto;
+}
+
+.card {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 1.15rem;
+  box-shadow: 0 10px 28px rgba(18, 37, 28, 0.04);
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  border-radius: 0.8rem;
+  padding: 0.78rem 1.15rem;
+  font-weight: 600;
+  transition: transform 0.15s ease, background 0.15s ease, box-shadow 0.15s ease;
+}
+
+.btn:hover {
+  transform: translateY(-1px);
+}
+
+.btn:disabled {
+  opacity: 0.7;
+  transform: none;
+}
+
+.btn-primary {
+  background: var(--forest);
+  color: white;
+  box-shadow: 0 8px 18px rgba(11, 59, 46, 0.18);
+}
+
+.btn-primary:hover {
+  background: var(--forest-2);
+}
+
+.btn-leaf {
+  background: var(--leaf);
+  color: white;
+}
+
+.btn-gold {
+  background: var(--gold);
+  color: var(--ink);
+}
+
+.btn-ghost {
+  border: 1px solid var(--line);
+  background: white;
+}
+
+.btn-ghost-light {
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  background: rgba(255, 255, 255, 0.08);
+  color: white;
+}
+
+.field {
+  width: 100%;
+  border: 1px solid var(--line);
+  background: #fcfcfa;
+  border-radius: 0.8rem;
+  padding: 0.8rem 0.95rem;
+}
+
+.field:focus {
+  outline: 2px solid rgba(15, 90, 67, 0.18);
+  border-color: var(--cobalt);
+  background: white;
+}
+
+.kicker {
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--cobalt);
+}
+
+.hero {
+  overflow: hidden;
+  border-radius: 1.6rem;
+  background: var(--forest);
+  color: white;
+  box-shadow: 0 24px 50px rgba(11, 59, 46, 0.18);
+}
+
+.hero-visual {
+  min-height: 100%;
+  background:
+    radial-gradient(circle at 20% 15%, rgba(255, 255, 255, 0.28), transparent 34%),
+    linear-gradient(160deg, #d5e0cf 0%, #9bb39a 52%, #6d8b74 100%);
+}
+
+.hero-tile {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 0.75rem;
+  min-height: 8.4rem;
+  border-radius: 1.1rem;
+  background: rgba(255, 255, 255, 0.92);
+  padding: 0.85rem;
+  box-shadow: 0 14px 28px rgba(18, 37, 28, 0.1);
+}
+
+.trust-item {
+  display: flex;
+  gap: 0.85rem;
+  align-items: flex-start;
+}
+
+.trust-icon {
+  display: grid;
+  place-items: center;
+  width: 2.4rem;
+  height: 2.4rem;
+  border-radius: 0.8rem;
+  background: #e8f3ed;
+  color: var(--forest);
+  flex-shrink: 0;
+}
+
+.category-chip {
+  display: flex;
+  flex-direction: column;
+  gap: 0.7rem;
+  align-items: stretch;
+  justify-content: center;
+  min-height: 9.4rem;
+  border: 1px solid var(--line);
+  border-radius: 1.1rem;
+  background: white;
+  text-align: center;
+  transition: border-color 0.15s ease, transform 0.15s ease;
+}
+
+.category-chip:hover {
+  border-color: #b7cfc4;
+  transform: translateY(-2px);
+}
+
+.estimate-total {
+  border-radius: 1rem;
+  background: var(--forest);
+  color: white;
+  padding: 1.15rem 1.2rem;
+}
+
+@media (max-width: 767px) {
+  .hero-tile {
+    min-height: 7.2rem;
+  }
+}

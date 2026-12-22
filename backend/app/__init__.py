@@ -1,0 +1,1 @@
+"""EuroHat API application package."""
